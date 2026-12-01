@@ -40,5 +40,565 @@
     "question": "How do I request a copy of my medical records?",
     "answer": "Submit a medical records request through the patient portal. Requests are normally processed within 7 business days.",
     "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_007",
+    "topic": "appointments",
+    "question": "How do I reschedule an appointment?",
+    "answer": "Reschedule through the patient portal or call the scheduling office. Please provide at least 24 hours of notice.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_008",
+    "topic": "appointments",
+    "question": "Does the clinic accept walk-in visits?",
+    "answer": "The clinic sees patients by appointment only. Call scheduling to ask whether a same-day appointment is available.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_009",
+    "topic": "appointments",
+    "question": "Are same-day appointments available?",
+    "answer": "A limited number of same-day appointments may be available. Call scheduling to check. Availability is not guaranteed.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_010",
+    "topic": "appointments",
+    "question": "Can I join a cancellation waitlist?",
+    "answer": "Ask scheduling to add you to the cancellation waitlist. Staff will contact you if an earlier appointment becomes available.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_011",
+    "topic": "appointments",
+    "question": "How will I receive appointment reminders?",
+    "answer": "Appointment reminders are sent by text or email according to the communication preferences saved in your patient portal.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_012",
+    "topic": "appointments",
+    "question": "What should I do if I am running late?",
+    "answer": "Call scheduling if you will be late. Patients arriving more than 15 minutes after their appointment time may need to reschedule.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_013",
+    "topic": "appointments",
+    "question": "Can I request a particular provider?",
+    "answer": "Tell scheduling which provider you would like to see. Appointment availability varies by provider.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_014",
+    "topic": "appointments",
+    "question": "Can I schedule appointments for two family members together?",
+    "answer": "Call scheduling to request appointments close together. Each family member needs a separate appointment, and adjacent times are not guaranteed.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_015",
+    "topic": "appointments",
+    "question": "Can I book my follow-up visit before leaving the clinic?",
+    "answer": "Yes. Stop at the checkout desk after your visit to schedule a follow-up appointment.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_016",
+    "topic": "appointments",
+    "question": "How do I confirm my appointment time?",
+    "answer": "Check the appointments section of the patient portal or contact scheduling to confirm your appointment date and time.",
+    "source": "Fictional clinic appointment guide"
+  },
+  {
+    "id": "faq_017",
+    "topic": "hours",
+    "question": "What are the clinic's regular opening hours?",
+    "answer": "The clinic is open Monday through Friday from 8 AM to 5 PM.",
+    "source": "Fictional clinic hours guide"
+  },
+  {
+    "id": "faq_018",
+    "topic": "hours",
+    "question": "Is the clinic open on weekends?",
+    "answer": "The clinic is closed on Saturdays and Sundays.",
+    "source": "Fictional clinic hours guide"
+  },
+  {
+    "id": "faq_019",
+    "topic": "hours",
+    "question": "Is the clinic open on holidays?",
+    "answer": "Holiday closures are posted in the patient portal. Scheduling staff contact patients whose appointments are affected.",
+    "source": "Fictional clinic hours guide"
+  },
+  {
+    "id": "faq_020",
+    "topic": "hours",
+    "question": "How will I know if severe weather closes the clinic?",
+    "answer": "Weather-related closure notices appear in the patient portal. Scheduling staff also contact patients with affected appointments.",
+    "source": "Fictional clinic hours guide"
+  },
+  {
+    "id": "faq_021",
+    "topic": "visits",
+    "question": "Where do I check in for my appointment?",
+    "answer": "Check in at the reception desk inside the main entrance.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_022",
+    "topic": "visits",
+    "question": "Can I complete registration forms before my visit?",
+    "answer": "Yes. Available registration forms can be completed in the patient portal before your appointment.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_023",
+    "topic": "visits",
+    "question": "What if I cannot complete the registration forms online?",
+    "answer": "Paper registration forms are available at reception. Arrive 30 minutes early if you need to complete them at the clinic.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_024",
+    "topic": "visits",
+    "question": "Can someone accompany me to my appointment?",
+    "answer": "One adult support person may accompany you. Contact the clinic before your appointment if you need additional support people.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_025",
+    "topic": "visits",
+    "question": "Can I bring my child to my own appointment?",
+    "answer": "Contact scheduling before your visit to discuss bringing a child. Clinic staff cannot provide childcare.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_026",
+    "topic": "visits",
+    "question": "Are masks available at the clinic?",
+    "answer": "Masks are available at reception. Staff will explain any current masking requirements when you arrive.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_027",
+    "topic": "visits",
+    "question": "Can I get a document confirming that I attended my appointment?",
+    "answer": "Ask the checkout desk for an appointment attendance note before leaving the clinic.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_028",
+    "topic": "visits",
+    "question": "How do I get a summary of my visit?",
+    "answer": "Your visit summary is available in the patient portal after it is finalized. You may also request a printed copy at checkout.",
+    "source": "Fictional clinic visitor guide"
+  },
+  {
+    "id": "faq_029",
+    "topic": "parking",
+    "question": "Where can someone drop me off?",
+    "answer": "The patient drop-off area is outside the main entrance. Vehicles may stop briefly for drop-off but cannot park there.",
+    "source": "Fictional clinic transportation guide"
+  },
+  {
+    "id": "faq_030",
+    "topic": "parking",
+    "question": "Does the clinic offer valet parking?",
+    "answer": "The clinic does not offer valet parking. Patients may use the free spaces in Lot A.",
+    "source": "Fictional clinic transportation guide"
+  },
+  {
+    "id": "faq_031",
+    "topic": "transportation",
+    "question": "Does the clinic provide rides to appointments?",
+    "answer": "The clinic does not provide rides. Reception can share information about local transportation resources.",
+    "source": "Fictional clinic transportation guide"
+  },
+  {
+    "id": "faq_032",
+    "topic": "transportation",
+    "question": "Where should I wait for my ride after an appointment?",
+    "answer": "Patients may wait in the main lobby until their ride arrives. The pickup area is outside the main entrance.",
+    "source": "Fictional clinic transportation guide"
+  },
+  {
+    "id": "faq_033",
+    "topic": "accessibility",
+    "question": "Are wheelchairs available?",
+    "answer": "Wheelchairs are available at reception for use inside the clinic. Ask a staff member for assistance.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_034",
+    "topic": "accessibility",
+    "question": "Is the main entrance wheelchair accessible?",
+    "answer": "The main entrance has a step-free route and automatic doors.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_035",
+    "topic": "accessibility",
+    "question": "Are language interpreters available?",
+    "answer": "Free interpreter services can be arranged. Tell scheduling your preferred language when booking your appointment.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_036",
+    "topic": "accessibility",
+    "question": "Can I request a sign language interpreter?",
+    "answer": "Contact scheduling before your appointment to request a sign language interpreter at no charge.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_037",
+    "topic": "accessibility",
+    "question": "Can I request forms in large print?",
+    "answer": "Large-print registration forms are available on request. Tell scheduling before your visit or ask reception when you arrive.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_038",
+    "topic": "accessibility",
+    "question": "Are service animals allowed?",
+    "answer": "Service animals are welcome at the clinic. Pets are not permitted inside.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_039",
+    "topic": "accessibility",
+    "question": "How do I request a quieter waiting area?",
+    "answer": "Tell reception that you need a quieter waiting space. Staff will check whether an alternative area is available.",
+    "source": "Fictional clinic accessibility guide"
+  },
+  {
+    "id": "faq_040",
+    "topic": "telehealth",
+    "question": "Does the clinic offer video appointments?",
+    "answer": "Video appointments are available for selected visit types. Ask scheduling whether your appointment is eligible.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_041",
+    "topic": "telehealth",
+    "question": "What equipment do I need for a video appointment?",
+    "answer": "You need a phone, tablet, or computer with a camera, microphone, and internet connection.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_042",
+    "topic": "telehealth",
+    "question": "Where do I find the link for my video visit?",
+    "answer": "Open the appointment details in the patient portal to find your video visit link.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_043",
+    "topic": "telehealth",
+    "question": "How early should I join my video appointment?",
+    "answer": "Open your video visit link 10 minutes before the scheduled appointment to check your connection.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_044",
+    "topic": "telehealth",
+    "question": "What should I do if my video visit disconnects?",
+    "answer": "Try reopening the visit link. If you cannot reconnect, call scheduling for assistance.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_045",
+    "topic": "telehealth",
+    "question": "Can a family member join my video appointment?",
+    "answer": "Tell your provider at the start of the visit if you want a family member to participate. Contact scheduling beforehand if the person needs to join from another location.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_046",
+    "topic": "telehealth",
+    "question": "Can I change an in-person appointment to a video visit?",
+    "answer": "Contact scheduling to ask whether your appointment can be changed to a video visit. Not all visit types are eligible.",
+    "source": "Fictional clinic telehealth guide"
+  },
+  {
+    "id": "faq_047",
+    "topic": "portal",
+    "question": "How do I create a patient portal account?",
+    "answer": "Ask reception for an activation link, then follow the email instructions to create your account.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_048",
+    "topic": "portal",
+    "question": "How do I reset my patient portal password?",
+    "answer": "Select Forgot password on the portal sign-in page and follow the instructions sent to your registered email address.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_049",
+    "topic": "portal",
+    "question": "What if my portal activation link has expired?",
+    "answer": "Contact reception to request a new portal activation link.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_050",
+    "topic": "portal",
+    "question": "How do I update my phone number or mailing address?",
+    "answer": "Update your contact information in the patient portal profile or ask reception to update it.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_051",
+    "topic": "portal",
+    "question": "How do I send my care team a message?",
+    "answer": "Open the messages section of the patient portal, choose your care team, and submit your message.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_052",
+    "topic": "portal",
+    "question": "How quickly are patient portal messages answered?",
+    "answer": "Routine portal messages are normally answered within 2 business days. The portal is not monitored continuously and should not be used for emergencies.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_053",
+    "topic": "portal",
+    "question": "Can I give a caregiver access to my patient portal?",
+    "answer": "Ask reception about the proxy access process. Caregivers should use their own authorized account rather than your login credentials.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_054",
+    "topic": "portal",
+    "question": "Who can help with a technical problem in the patient portal?",
+    "answer": "Contact reception during clinic hours for help reaching the portal support team. Do not send your password to clinic staff.",
+    "source": "Fictional clinic patient portal guide"
+  },
+  {
+    "id": "faq_055",
+    "topic": "billing",
+    "question": "How can I pay my bill?",
+    "answer": "Pay through the patient portal or at reception using a debit or credit card.",
+    "source": "Fictional clinic billing guide"
+  },
+  {
+    "id": "faq_056",
+    "topic": "billing",
+    "question": "Does the clinic offer payment plans?",
+    "answer": "Contact billing through the patient portal to discuss a payment plan. Eligibility and payment terms are reviewed individually.",
+    "source": "Fictional clinic billing guide"
+  },
+  {
+    "id": "faq_057",
+    "topic": "billing",
+    "question": "How do I request an itemized bill?",
+    "answer": "Send an itemized bill request to the billing office through the patient portal.",
+    "source": "Fictional clinic billing guide"
+  },
+  {
+    "id": "faq_058",
+    "topic": "billing",
+    "question": "What should I do if I think a charge is incorrect?",
+    "answer": "Contact billing through the patient portal and identify the charge you want reviewed. Include the statement date, but do not send payment card details in your message.",
+    "source": "Fictional clinic billing guide"
+  },
+  {
+    "id": "faq_059",
+    "topic": "billing",
+    "question": "Can I request an estimate before my appointment?",
+    "answer": "Contact billing before your visit to request an estimate. An estimate is not a guarantee of the final charge or insurance payment.",
+    "source": "Fictional clinic billing guide"
+  },
+  {
+    "id": "faq_060",
+    "topic": "billing",
+    "question": "How do I get a receipt for a payment?",
+    "answer": "Portal payments have receipts in the billing section. For payments made at reception, request a receipt when paying.",
+    "source": "Fictional clinic billing guide"
+  },
+  {
+    "id": "faq_061",
+    "topic": "insurance",
+    "question": "How do I find out whether the clinic accepts my insurance?",
+    "answer": "Contact your insurer and the clinic billing office before your appointment to confirm network participation and benefits.",
+    "source": "Fictional clinic insurance guide"
+  },
+  {
+    "id": "faq_062",
+    "topic": "insurance",
+    "question": "When is my copay collected?",
+    "answer": "If your insurance plan requires a copay, it is collected at check-in. Your insurer determines the copay amount.",
+    "source": "Fictional clinic insurance guide"
+  },
+  {
+    "id": "faq_063",
+    "topic": "insurance",
+    "question": "Do I need a referral for my appointment?",
+    "answer": "Referral requirements depend on your insurance plan and visit type. Confirm the requirements with your insurer before booking.",
+    "source": "Fictional clinic insurance guide"
+  },
+  {
+    "id": "faq_064",
+    "topic": "insurance",
+    "question": "How do I update my insurance information?",
+    "answer": "Upload your current insurance card through the patient portal or bring it to reception before your visit.",
+    "source": "Fictional clinic insurance guide"
+  },
+  {
+    "id": "faq_065",
+    "topic": "insurance",
+    "question": "Can I schedule an appointment if I do not have insurance?",
+    "answer": "Self-pay appointments are available. Contact billing before scheduling to discuss estimated charges and payment arrangements.",
+    "source": "Fictional clinic insurance guide"
+  },
+  {
+    "id": "faq_066",
+    "topic": "insurance",
+    "question": "Who should I contact if my insurer denies a claim?",
+    "answer": "Contact your insurer to ask about the denial and notify the clinic billing office so staff can review the claim information.",
+    "source": "Fictional clinic insurance guide"
+  },
+  {
+    "id": "faq_067",
+    "topic": "records",
+    "question": "How do I send my medical records to another clinic?",
+    "answer": "Submit a signed release through the patient portal and include the receiving clinic's contact information.",
+    "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_068",
+    "topic": "records",
+    "question": "How do I request a correction to my medical record?",
+    "answer": "Submit an amendment request through the patient portal describing the entry and the correction you are requesting.",
+    "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_069",
+    "topic": "records",
+    "question": "How do I request my vaccination history?",
+    "answer": "Request your vaccination history through the patient portal's medical records section. The clinic can provide only vaccinations documented in its records.",
+    "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_070",
+    "topic": "records",
+    "question": "Can I bring medical records from another provider?",
+    "answer": "Yes. Bring copies to your appointment or ask reception how to submit them securely before your visit.",
+    "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_071",
+    "topic": "records",
+    "question": "Can I pick up printed medical records at the clinic?",
+    "answer": "When submitting your records request, select pickup if available. Wait for confirmation that the records are ready and bring a photo ID.",
+    "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_072",
+    "topic": "records",
+    "question": "How can I check the status of a medical records request?",
+    "answer": "Send a message to the medical records team through the patient portal and include the date you submitted your request.",
+    "source": "Fictional clinic medical records guide"
+  },
+  {
+    "id": "faq_073",
+    "topic": "laboratory",
+    "question": "Where do I check in for a laboratory appointment?",
+    "answer": "Check in at the main reception desk. Staff will direct you to the laboratory waiting area.",
+    "source": "Fictional clinic laboratory guide"
+  },
+  {
+    "id": "faq_074",
+    "topic": "laboratory",
+    "question": "Do I need an order before scheduling a laboratory test?",
+    "answer": "A provider's order is required for laboratory testing at this clinic. Contact your care team if you are unsure whether an order has been placed.",
+    "source": "Fictional clinic laboratory guide"
+  },
+  {
+    "id": "faq_075",
+    "topic": "laboratory",
+    "question": "How do I find the preparation instructions for my laboratory test?",
+    "answer": "Check the instructions supplied by your ordering care team. Contact that team if the instructions are missing or unclear.",
+    "source": "Fictional clinic laboratory guide"
+  },
+  {
+    "id": "faq_076",
+    "topic": "laboratory",
+    "question": "Where can I view my laboratory results?",
+    "answer": "Released laboratory results appear in the patient portal. Contact your care team with questions about what a result means.",
+    "source": "Fictional clinic laboratory guide"
+  },
+  {
+    "id": "faq_077",
+    "topic": "laboratory",
+    "question": "What should I do if my laboratory results are not in the portal?",
+    "answer": "Contact the ordering care team to ask about the status of your results. Processing and release times vary by test.",
+    "source": "Fictional clinic laboratory guide"
+  },
+  {
+    "id": "faq_078",
+    "topic": "prescriptions",
+    "question": "How do I request a prescription refill?",
+    "answer": "Submit a refill request through the patient portal. Allow 3 business days for review. Approval is not guaranteed.",
+    "source": "Fictional clinic prescription guide"
+  },
+  {
+    "id": "faq_079",
+    "topic": "prescriptions",
+    "question": "How do I change my preferred pharmacy?",
+    "answer": "Update your preferred pharmacy in the patient portal or contact your care team before requesting a refill.",
+    "source": "Fictional clinic prescription guide"
+  },
+  {
+    "id": "faq_080",
+    "topic": "prescriptions",
+    "question": "What information should I include in a refill request?",
+    "answer": "Include the medication name, the strength shown on the label, and your preferred pharmacy. The care team reviews the request.",
+    "source": "Fictional clinic prescription guide"
+  },
+  {
+    "id": "faq_081",
+    "topic": "prescriptions",
+    "question": "How do I check the status of my refill request?",
+    "answer": "Check the patient portal for a response from your care team. Contact the team if you need an update after 3 business days.",
+    "source": "Fictional clinic prescription guide"
+  },
+  {
+    "id": "faq_082",
+    "topic": "prescriptions",
+    "question": "Who should I contact with a question about my prescription instructions?",
+    "answer": "Contact your prescribing care team or pharmacist for clarification about your prescription instructions.",
+    "source": "Fictional clinic prescription guide"
+  },
+  {
+    "id": "faq_083",
+    "topic": "feedback",
+    "question": "How can I submit feedback about my visit?",
+    "answer": "Send feedback through the patient portal or ask reception for a patient feedback form.",
+    "source": "Fictional clinic patient support guide"
+  },
+  {
+    "id": "faq_084",
+    "topic": "feedback",
+    "question": "How do I report a concern about my experience?",
+    "answer": "Ask reception to connect you with the clinic manager, or submit your concern through the patient portal.",
+    "source": "Fictional clinic patient support guide"
+  },
+  {
+    "id": "faq_085",
+    "topic": "lost_property",
+    "question": "Who should I contact if I left something at the clinic?",
+    "answer": "Contact reception during clinic hours and describe the missing item. Staff will check the clinic's lost property collection.",
+    "source": "Fictional clinic patient support guide"
+  },
+  {
+    "id": "faq_086",
+    "topic": "privacy",
+    "question": "Where can I get the clinic's privacy notice?",
+    "answer": "A copy of the clinic's privacy notice is available at reception and in the patient portal.",
+    "source": "Fictional clinic privacy guide"
   }
 ]

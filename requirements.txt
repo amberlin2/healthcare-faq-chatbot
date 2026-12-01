@@ -1,4 +1,7 @@
 chromadb
-ollama
-streamlit
 ipykernel
+numpy
+ollama
+scikit-learn
+sentence-transformers
+streamlit
